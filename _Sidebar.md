@@ -3,6 +3,7 @@
 **Running it**
 - [Launcher](Launcher)
 - [Settings and options](Settings-and-Options)
+- [Steam Input](Steam-Input)
 - [Testing](Testing)
 - [House layout files](House-Layout-Files)
 

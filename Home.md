@@ -6,6 +6,7 @@ Start with the [README](https://github.com/riyukuro/MS2Godot#readme). These page
 **Running it**
 - [Launcher](Launcher): single player, the server list, the launcher's command line
 - [Settings and options](Settings-and-Options): data paths, window, the options file, debug switches
+- [Steam Input](Steam-Input): playing through Steam with any controller, a sample layout, the pad radial menu
 - [Testing](Testing): suites, data variables, scene checks
 - [House layout files](House-Layout-Files): export and import a house layout, the file format
 
