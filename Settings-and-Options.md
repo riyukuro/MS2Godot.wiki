@@ -56,3 +56,19 @@ godot-mono --path . -- --shots /some/dir
 Navigation debug overlay: `--nav` (or F9 in the field) draws the field's navigation mesh. `src/Ms2.Navigation` builds it
 with DotRecast (MIT) from the field's collision data, using the same settings as the Maple2 server fork it was adapted
 from (AGPL-3.0, notices in the source files), and caches it under `user://navmesh`.
+
+### Key bindings
+
+The key binding pages of the options dialog take the mouse's middle and side buttons as keys, as the client does. Not the
+client: a wheel turn under exactly one of Ctrl, Shift or Alt is a key too (*Ctrl+Wheel Up*, *Shift+Wheel Down* and so
+on). To bind one, hold the modifier and turn the wheel while the key field waits for a key. A modifier pressed and let go
+on its own binds the modifier itself, as before.
+
+In play, each notch presses a bound wheel key once, and the camera does not zoom on it. That only happens over the field:
+over a window, or while a text field has the focus, the notch does what the wheel does there. A modifier + wheel turn
+with no binding zooms the camera as before. A quick slot shows a wheel key in short, to fit its key label: *C*, *S* or
+*A* for the modifier, then *WhUp* or *WhDn* (so *S+WhDn* is Shift+Wheel Down).
+
+The wheel keys are saved with the rest of the key table on the server. The original client does not know them: it skips
+them when it loads the table, and the next time it sends the table to the server it sends all of it, without them. So
+wheel bindings are lost if the character logs in with the original client; bind them again afterwards.
