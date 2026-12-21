@@ -4,6 +4,7 @@
 - [Launcher](Launcher)
 - [Settings and options](Settings-and-Options)
 - [Testing](Testing)
+- [House layout files](House-Layout-Files)
 
 **How it is built**
 - [UI runtime](UI-Runtime)

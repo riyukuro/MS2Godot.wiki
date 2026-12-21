@@ -7,6 +7,7 @@ Start with the [README](https://github.com/riyukuro/MS2Godot#readme). These page
 - [Launcher](Launcher): single player, the server list, the launcher's command line
 - [Settings and options](Settings-and-Options): data paths, window, the options file, debug switches
 - [Testing](Testing): suites, data variables, scene checks
+- [House layout files](House-Layout-Files): export and import a house layout, the file format
 
 **How it is built**
 - [UI runtime](UI-Runtime): UI movies, the ActionScript runtime, generated UI code, character creation
