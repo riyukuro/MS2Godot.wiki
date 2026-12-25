@@ -5,9 +5,9 @@ them is shipped.
 
 ## Which servers they fit
 
-Servers that speak the **Korean protocol** (KMS2, version 2525). **No Chinese server is supported by its own protocol**: none is
-known to run, and MS2Godot does not guess at its packets. Global (GMS2) servers do not fit either; the server list says so and asks
-before it connects.
+Servers that speak the **Korean protocol** (KMS2, version 2525). **A server that speaks the Chinese version's own protocol is
+not supported**: its packets are not known, and MS2Godot does not guess at them. Global (GMS2) servers do not fit either; the
+server list says so and asks before it connects.
 
 ## Setting it up
 
@@ -15,27 +15,28 @@ before it connects.
 - For one server only: open the server in the list (Add or Edit) and choose the folder in its **Game Files** row. It is shown as
   the Chinese version (CMS2).
 
-The first start prepares the files once, which takes several minutes. Files of several versions can be used on one install; what is
-prepared for one version is kept apart from the others.
+The first start prepares the files once, which takes several minutes. Files of several versions can be used on one install; what
+is prepared for one version is kept apart from the others.
 
 ## What works
 
 The Chinese archives are split into many parts and use forms the other versions do not have; they are read directly. Maps, npcs,
-sounds with the Chinese voices, films and all windows come from the Chinese files, in Chinese, drawn with that client's own fonts.
-Played through on a server for the Korean version: login, making a character, quests, fights, shops, bank, mail, a dungeon and a house.
+sounds with the Chinese voices, films and all windows come from the Chinese files, in Chinese, drawn with that client's own
+fonts. Played through on a server for the Korean version: login, making a character, quests, fights, shops, bank, mail, a
+dungeon and a house.
 
-What the Chinese client does differently by itself is followed: its fees and prices, its chat commands, the health advice on the
-character list, and the features its files turn on or off. The meret counter at the top of the screen, for example, is off there.
+What the Chinese client does differently by itself is followed: its chat commands, the health advice on the character list, and
+the features its files turn on or off. The meret counter at the top of the screen, for example, is off there.
 
 ## Good to know
 
-- The server decides what exists. Many items of the Korean version have data but no name in the Chinese files: they show without a
-  name and can be worn and used. About 650 have no data there at all: such an item is not shown, and what lies after it in the
-  same bag tab is missing too, as in the original client. Bank it or drop it with the Korean files. An item that only the Chinese
-  version has is refused by a server for the Korean version.
-- The server also decides which character names it takes. Many allow Latin letters and digits only, and then refuse a Chinese name
-  with the Chinese client's own message. Chat takes Chinese text.
-- A fee shown in a window is the Chinese client's; a server for the Korean version may charge its own.
-- MS2Godot's own texts (launcher, added options) have a Chinese translation. It is machine written, corrections are welcome. A few
-  lines of the setup screen are English in every language.
+- The server decides what exists, and it knows items the Chinese files do not. Some 900 items of the Korean version have data
+  but no name there, and about 680 have no data at all. Both are shown under their number, in the bag and in every other window.
+  An item without data has a plain icon when its picture is missing too, and it can be moved, sold, dropped or stored. An item
+  that only the Chinese version has is refused by a server for the Korean version.
+- The server also decides which character names it takes. Many allow Latin letters and digits only, and then refuse a Chinese
+  name with the Chinese client's own message. Chat and mail take Chinese text, and Korean text of other players is shown.
+- Revival, crafting and design market fees are shown as a server for the Korean version charges them. The Chinese client's own
+  formulas differ and would show prices nobody asks for.
+- MS2Godot's own texts (launcher, added options) have a Chinese translation. It is machine written, corrections are welcome.
 - Some map names are Korean in the Chinese files themselves.
