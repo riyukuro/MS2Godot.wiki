@@ -4,6 +4,7 @@
 - [Launcher](Launcher)
 - [Settings and options](Settings-and-Options)
 - [Steam Input](Steam-Input)
+- [Chinese client files](Chinese-Client-Files)
 - [Testing](Testing)
 - [House layout files](House-Layout-Files)
 

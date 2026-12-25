@@ -13,6 +13,7 @@ CI runs the first command with no game data, so the data-dependent tests skip th
 | `MS2_DATA` | the client's `Data` folder the tests read (the KMS2 client, or a GMS2 one) |
 | `MS2_GMS2_DATA` | a GMS2 client's `Data` folder; the GMS2-only tests read it |
 | `MS2_KMS_DATA` | a KMS2 `Data` folder, for KMS cases in a run whose `MS2_DATA` is GMS2 data |
+| `MS2_CMS2_DATA` | a CMS2 (Chinese) `Data` folder; with it set the data tests also run on those files |
 | `MS2_NIFXML` | `nif.xml`; the NIF tests also find `external/nifxml/nif.xml` (the submodule) when it is unset |
 
 A NIF test that finds no `nif.xml` is ignored, so a run with skipped tests is not a full run.
