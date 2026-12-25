@@ -29,8 +29,10 @@ character list, and the features its files turn on or off. The meret counter at 
 
 ## Good to know
 
-- The server decides what exists. An item only the Korean version has shows without a name, but can be worn and used; one that only
-  the Chinese version has is refused by a server for the Korean version.
+- The server decides what exists. Many items of the Korean version have data but no name in the Chinese files: they show without a
+  name and can be worn and used. About 650 have no data there at all: such an item is not shown, and what lies after it in the
+  same bag tab is missing too, as in the original client. Bank it or drop it with the Korean files. An item that only the Chinese
+  version has is refused by a server for the Korean version.
 - The server also decides which character names it takes. Many allow Latin letters and digits only, and then refuse a Chinese name
   with the Chinese client's own message. Chat takes Chinese text.
 - A fee shown in a window is the Chinese client's; a server for the Korean version may charge its own.
